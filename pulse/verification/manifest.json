@@ -1,0 +1,61 @@
+{
+ "controller_sha256": "65c645221bf1d66b35ece4a26f06b269ae8903e6a256cdc18635eee907d6cc22",
+ "inputs": {
+  "HPZ_force.json": "49917cd18b6c8747a863d3e0793eecbb4ee2ff1ca3624507d59e8151f7b407e8",
+  "HPZ_actuator.json": "ac91ff568e243f665ef2b36a925f009e5f8d1cc1547a45644065fff5857f4eaf",
+  "PPN_force.json": "3226218501a8262e81ec2ddf70ac704bb1c14971d55fdddea196748c1a70b0a5",
+  "PPN_actuator.json": "56021ccd8b054636de6c5c378756b96baa95282fa445d9541f47d627b889b1a8"
+ },
+ "primary": {
+  "modes": 7,
+  "angular": 20,
+  "horizon": 132,
+  "far": 61.0,
+  "tilt": 0.46,
+  "asym": 55,
+  "step": 0.061,
+  "degree": 43
+ },
+ "comparison": {
+  "modes": 5,
+  "angular": 14,
+  "horizon": 84,
+  "far": 46.0,
+  "tilt": 0.35,
+  "asym": 41,
+  "step": 0.084,
+  "degree": 37
+ },
+ "grid_fine": {
+  "nfreq": 540,
+  "nv": 400,
+  "cut": 520,
+  "norm": 1753.8121039325615,
+  "pi_kbar": 25.836112680842486,
+  "max_derivative_error": 6.569287587513538e-12
+ },
+ "grid_coarse": {
+  "nfreq": 390,
+  "nv": 325,
+  "cut": 390,
+  "norm": 1753.8121039325617,
+  "pi_kbar": 25.836112680842493,
+  "max_derivative_error": 1.347948221831619e-09
+ },
+ "data": {
+  "stationary.csv": "0417dcd360f3e4da52ef067cb1e946cebccdf21bf82fba241bd89224355adeb7",
+  "signed.csv": "7429f0272cb1461500f1e5b397568ddcd43e58ff13c4131a7247dd4803c5a48f",
+  "branches.csv": "07474e6fcd97392fe85070548b167c1df524275517f3c9b9271c13c5c9b629c1",
+  "pulse.csv": "15fc7595060df884949598531f4c17e658909c01ccf635aa27accd2341d0c712",
+  "convergence.csv": "05b983b632b6cbde4c6ff4f96cb44b263a2bf56d0e22ea479891423f73ce9a26",
+  "waveforms.csv": "cdcb442d4f1906077896a8a77823f0b1a048e2251f7fa4c05ad27f10f2743085"
+ },
+ "scripts": {
+  "frozen_source.py": "031fff8dcf3389dd1bbc71c285cb7ce11e295ece20026126db306cee4f88e7e8",
+  "radial_transfer.py": "5b0b11802d640a6d85a5a6dd43a7b5c420ab165b1507958d6ca0aeb219c2f9eb",
+  "pulse.py": "ce8a683a19b1bb0aabb1a5c88ea580dfa168be7e8dc326724fb71f936beefb18",
+  "experiment.py": "2218a37555ab23e0540948daac5d3995d20448e37395a7d3463a1a50aa4380b2"
+ },
+ "python": "3.12.13 | packaged by conda-forge | (main, Mar  5 2026, 16:36:12) [MSC v.1944 64 bit (AMD64)]",
+ "numpy": "2.4.6"
+}

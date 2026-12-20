@@ -1,0 +1,200 @@
+{
+ "spin": 0.5593292071858694,
+ "tag": "fine",
+ "offset": 0,
+ "control_hash": "e61323f947dfb9911e26cf7a694b18fb0e63d6b93ccad4997fe034481925a76f",
+ "inputs": {
+  "HPZ_force.json": "49917cd18b6c8747a863d3e0793eecbb4ee2ff1ca3624507d59e8151f7b407e8",
+  "HPZ_actuator.json": "ac91ff568e243f665ef2b36a925f009e5f8d1cc1547a45644065fff5857f4eaf",
+  "PPN_force.json": "3226218501a8262e81ec2ddf70ac704bb1c14971d55fdddea196748c1a70b0a5",
+  "PPN_actuator.json": "56021ccd8b054636de6c5c378756b96baa95282fa445d9541f47d627b889b1a8"
+ },
+ "grid": [
+  720,
+  535,
+  700,
+  700
+ ],
+ "radial": {
+  "modes": 9,
+  "angular": 24,
+  "horizon": 174,
+  "far": 71.0,
+  "tilt": 0.44,
+  "asym": 65,
+  "step": 0.053,
+  "degree": 47
+ },
+ "checks": [
+  {
+   "resolution": "fine",
+   "offset": 0,
+   "L": 128,
+   "receiver_min_v": -0.9999941072178984,
+   "receiver_max_v": 0.9999941072178984,
+   "max_abs_record": 185788.04003972845,
+   "angular_branch_consistency": 3.0717313272599105e-16,
+   "equator_consistency": 6.392747577159338e-16,
+   "max_omitted_spherical": 3.631198415723358e-05,
+   "eigenvector_zero_overlap": 0.8807071164754018
+  },
+  {
+   "resolution": "fine",
+   "offset": 0,
+   "L": 192,
+   "receiver_min_v": -0.9999941072178984,
+   "receiver_max_v": 0.9999941072178984,
+   "max_abs_record": 89104.22492640933,
+   "angular_branch_consistency": 2.83233740311493e-16,
+   "equator_consistency": 6.392744201873581e-16,
+   "max_omitted_spherical": 2.4954936772203488e-06,
+   "eigenvector_zero_overlap": 0.9454791379143546
+  },
+  {
+   "resolution": "fine",
+   "offset": 0,
+   "L": 256,
+   "receiver_min_v": -0.9999941072178984,
+   "receiver_max_v": 0.9999941072178984,
+   "max_abs_record": 53170.65055051167,
+   "angular_branch_consistency": 3.0713797059799474e-16,
+   "equator_consistency": 6.671940127433754e-16,
+   "max_omitted_spherical": 2.646700777165087e-07,
+   "eigenvector_zero_overlap": 0.969953676395701
+  },
+  {
+   "resolution": "fine",
+   "offset": 0,
+   "L": 384,
+   "receiver_min_v": -0.9999941072178984,
+   "receiver_max_v": 0.9999941072178984,
+   "max_abs_record": 30191.583760789264,
+   "angular_branch_consistency": 3.4339069969520107e-16,
+   "equator_consistency": 9.149887636629097e-16,
+   "max_omitted_spherical": 9.197568402086461e-09,
+   "eigenvector_zero_overlap": 0.9872478221394646
+  },
+  {
+   "resolution": "fine",
+   "offset": 0,
+   "L": 512,
+   "receiver_min_v": -0.9999941072178984,
+   "receiver_max_v": 0.9999941072178984,
+   "max_abs_record": 21169.445685015253,
+   "angular_branch_consistency": 3.0713967828076044e-16,
+   "equator_consistency": 1.16614610279682e-15,
+   "max_omitted_spherical": 6.994920009476611e-10,
+   "eigenvector_zero_overlap": 0.993056245885496
+  },
+  {
+   "resolution": "fine",
+   "offset": 0,
+   "L": 768,
+   "receiver_min_v": -0.9999941072178984,
+   "receiver_max_v": 0.9999941072178984,
+   "max_abs_record": 13238.796752300226,
+   "angular_branch_consistency": 3.650291805144978e-16,
+   "equator_consistency": 8.183612710490949e-16,
+   "max_omitted_spherical": 2.345472922907632e-11,
+   "eigenvector_zero_overlap": 0.9970301307876025
+  },
+  {
+   "resolution": "fine",
+   "offset": 0,
+   "L": 1024,
+   "receiver_min_v": -0.9999941072178984,
+   "receiver_max_v": 0.9999941072178984,
+   "max_abs_record": 9635.131560400594,
+   "angular_branch_consistency": 4.3436092765068496e-16,
+   "equator_consistency": 9.149432452188512e-16,
+   "max_omitted_spherical": 2.4209313892202455e-12,
+   "eigenvector_zero_overlap": 0.9983646072778201
+  },
+  {
+   "resolution": "fine",
+   "offset": 0,
+   "L": 1536,
+   "receiver_min_v": -0.9999941072178984,
+   "receiver_max_v": 0.9999941072178984,
+   "max_abs_record": 6241.253644410009,
+   "angular_branch_consistency": 4.12044703761499e-16,
+   "equator_consistency": 7.2690469890254655e-16,
+   "max_omitted_spherical": 1.1673996407002035e-13,
+   "eigenvector_zero_overlap": 0.999289377376588
+  },
+  {
+   "resolution": "fine",
+   "offset": 0,
+   "L": 2048,
+   "receiver_min_v": -0.9999941072178984,
+   "receiver_max_v": 0.9999941072178984,
+   "max_abs_record": 4621.371776648217,
+   "angular_branch_consistency": 4.644442692766817e-16,
+   "equator_consistency": 7.853560965705079e-16,
+   "max_omitted_spherical": 1.4343162382842058e-14,
+   "eigenvector_zero_overlap": 0.9996049429040355
+  },
+  {
+   "resolution": "fine",
+   "offset": 0,
+   "L": 3072,
+   "receiver_min_v": -0.9999941072178984,
+   "receiver_max_v": 0.9999941072178984,
+   "max_abs_record": 3044.6031706589915,
+   "angular_branch_consistency": 2.857989441839302e-16,
+   "equator_consistency": 7.963432065226787e-16,
+   "max_omitted_spherical": 7.732943082714434e-16,
+   "eigenvector_zero_overlap": 0.9998265210845518
+  },
+  {
+   "resolution": "fine",
+   "offset": 0,
+   "L": 4096,
+   "receiver_min_v": -0.9999941072178984,
+   "receiver_max_v": 0.9999941072178984,
+   "max_abs_record": 2275.010834358948,
+   "angular_branch_consistency": 4.105260879139653e-16,
+   "equator_consistency": 8.059648404903024e-16,
+   "max_omitted_spherical": 9.896726312982755e-17,
+   "eigenvector_zero_overlap": 0.9999030144977444
+  },
+  {
+   "resolution": "fine",
+   "offset": 0,
+   "L": 8192,
+   "receiver_min_v": -0.9999941072178984,
+   "receiver_max_v": 0.9999941072178984,
+   "max_abs_record": 1141.7520440860756,
+   "angular_branch_consistency": 3.7213416418157326e-16,
+   "equator_consistency": 6.301248129285495e-16,
+   "max_omitted_spherical": 7.362833491559758e-19,
+   "eigenvector_zero_overlap": 0.9999759787375272
+  },
+  {
+   "resolution": "fine",
+   "offset": 0,
+   "L": 16384,
+   "receiver_min_v": -0.9999941072178984,
+   "receiver_max_v": 0.9999941072178984,
+   "max_abs_record": 592.5304757777217,
+   "angular_branch_consistency": 3.892119778564616e-16,
+   "equator_consistency": 8.079712667435485e-16,
+   "max_omitted_spherical": 5.6186260872852796e-21,
+   "eigenvector_zero_overlap": 0.9999940229761122
+  }
+ ],
+ "stationary": [
+  [
+   0.0,
+   21.028285618760364
+  ],
+  [
+   14.01153699584323,
+   -7.284388447097141
+  ],
+  [
+   1.0,
+   -2.1411909486677572e-55
+  ]
+ ]
+}

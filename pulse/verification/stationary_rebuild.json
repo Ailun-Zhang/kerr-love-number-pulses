@@ -1,0 +1,32 @@
+{
+  "HPZ_force.json": {
+    "all_terms_equal": true,
+    "byte_identical": true,
+    "sha256": "49917cd18b6c8747a863d3e0793eecbb4ee2ff1ca3624507d59e8151f7b407e8"
+  },
+  "PPN_force.json": {
+    "all_terms_equal": true,
+    "byte_identical": true,
+    "sha256": "3226218501a8262e81ec2ddf70ac704bb1c14971d55fdddea196748c1a70b0a5"
+  },
+  "HPZ_actuator.json": {
+    "all_terms_equal": true,
+    "byte_identical": true,
+    "sha256": "ac91ff568e243f665ef2b36a925f009e5f8d1cc1547a45644065fff5857f4eaf"
+  },
+  "PPN_actuator.json": {
+    "all_terms_equal": true,
+    "byte_identical": true,
+    "sha256": "56021ccd8b054636de6c5c378756b96baa95282fa445d9541f47d627b889b1a8"
+  },
+  "trial22.json": {
+    "all_terms_equal": true,
+    "byte_identical": true,
+    "sha256": "1872917dd1f20e930315e4dbf5bf1208f4101fcb9d04a196b55dadbfb51664c2"
+  },
+  "source22.json": {
+    "all_terms_equal": true,
+    "byte_identical": true,
+    "sha256": "2e8a102afd42f230814b4f80b05afd7cbb10e34b5e026d14d919dc8af103f34e"
+  }
+}

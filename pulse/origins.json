@@ -1,0 +1,284 @@
+[
+  {
+    "file": "inputs/HPZ_force.json",
+    "source": "HPZ_force.json",
+    "original_sha256": "49917cd18b6c8747a863d3e0793eecbb4ee2ff1ca3624507d59e8151f7b407e8",
+    "edited": false
+  },
+  {
+    "file": "inputs/HPZ_actuator.json",
+    "source": "HPZ_actuator.json",
+    "original_sha256": "ac91ff568e243f665ef2b36a925f009e5f8d1cc1547a45644065fff5857f4eaf",
+    "edited": false
+  },
+  {
+    "file": "inputs/PPN_force.json",
+    "source": "PPN_force.json",
+    "original_sha256": "3226218501a8262e81ec2ddf70ac704bb1c14971d55fdddea196748c1a70b0a5",
+    "edited": false
+  },
+  {
+    "file": "inputs/PPN_actuator.json",
+    "source": "PPN_actuator.json",
+    "original_sha256": "56021ccd8b054636de6c5c378756b96baa95282fa445d9541f47d627b889b1a8",
+    "edited": false
+  },
+  {
+    "file": "inputs/trial22.json",
+    "source": "trial.json",
+    "original_sha256": "1872917dd1f20e930315e4dbf5bf1208f4101fcb9d04a196b55dadbfb51664c2",
+    "edited": false
+  },
+  {
+    "file": "inputs/source22.json",
+    "source": "source1.json",
+    "original_sha256": "2e8a102afd42f230814b4f80b05afd7cbb10e34b5e026d14d919dc8af103f34e",
+    "edited": false
+  },
+  {
+    "file": "snapshots/branches.csv",
+    "source": "branches.csv",
+    "original_sha256": "07474e6fcd97392fe85070548b167c1df524275517f3c9b9271c13c5c9b629c1",
+    "edited": false
+  },
+  {
+    "file": "snapshots/chart.csv",
+    "source": "chart.csv",
+    "original_sha256": "8b4a4ba38639faf51253e87554adfc01fe3f6bab771e7104c3a397905a16967e",
+    "edited": false
+  },
+  {
+    "file": "snapshots/ratio.csv",
+    "source": "ratio.csv",
+    "original_sha256": "4661949d7d9ba52e6c7ba86d8996ebca94c223dbba32e822861e1d575d5d1b5a",
+    "edited": false
+  },
+  {
+    "file": "snapshots/measured.json",
+    "source": "measured.json",
+    "original_sha256": "33de77d19c64162a31776947fb2a74af866e48ee550df9031475b7aa96dbdd54",
+    "edited": false
+  },
+  {
+    "file": "snapshots/finite22.json",
+    "source": "finite22.json",
+    "original_sha256": "7dd9025ef686eff9f48517ed48ef08d88cfce73c400cc5a57f21e96fa977ced1",
+    "edited": false
+  },
+  {
+    "file": "snapshots/nullwave.csv",
+    "source": "nullwave.csv",
+    "original_sha256": "48b96650d705eec46f61f7aa86131665185bb190c10e109a8df7474f9bf82d57",
+    "edited": false
+  },
+  {
+    "file": "snapshots/pulse.csv",
+    "source": "pulse.csv",
+    "original_sha256": "15fc7595060df884949598531f4c17e658909c01ccf635aa27accd2341d0c712",
+    "edited": false
+  },
+  {
+    "file": "snapshots/stencils.csv",
+    "source": "stencils.csv",
+    "original_sha256": "46fcb61c3ad7c2982ef68cb2cc97a640e0bcd0460f7e36f1a6a1fa5663011ffe",
+    "edited": false
+  },
+  {
+    "file": "snapshots/errors.csv",
+    "source": "errors.csv",
+    "original_sha256": "837129d5c36fdb2b0df51b6d0f2d8a16972619f95e4c88a90fb827b1d44a94cc",
+    "edited": false
+  },
+  {
+    "file": "snapshots/convergence.csv",
+    "source": "convergence.csv",
+    "original_sha256": "a9c2e67dc6ec602ad537b5665a0b2427498f18f20cdc45a53ea7100e9213f885",
+    "edited": false
+  },
+  {
+    "file": "snapshots/weak_form.csv",
+    "source": "weak_form.csv",
+    "original_sha256": "84825865ead1baa52197335f4fe9a8e694492c24ddf5310bba1a0e6bab7b390b",
+    "edited": false
+  },
+  {
+    "file": "snapshots/conditioning.csv",
+    "source": "conditioning.csv",
+    "original_sha256": "d0204fdab2aa5be3e6c240edda63a1bc50ba3420f7df43bf32c43e5c1837cb37",
+    "edited": false
+  },
+  {
+    "file": "snapshots/held_out.csv",
+    "source": "held_out.csv",
+    "original_sha256": "0d0222340de503214941f8ea63908429bca8d0efaf7e0773d5c61c6070b21951",
+    "edited": false
+  },
+  {
+    "file": "snapshots/stationary.csv",
+    "source": "stationary.csv",
+    "original_sha256": "0417dcd360f3e4da52ef067cb1e946cebccdf21bf82fba241bd89224355adeb7",
+    "edited": false
+  },
+  {
+    "file": "scripts/radial_transfer.py",
+    "source": "radial_transfer.py",
+    "original_sha256": "5b0b11802d640a6d85a5a6dd43a7b5c420ab165b1507958d6ca0aeb219c2f9eb",
+    "edited": false
+  },
+  {
+    "file": "scripts/pulse.py",
+    "source": "pulse.py",
+    "original_sha256": "ce8a683a19b1bb0aabb1a5c88ea580dfa168be7e8dc326724fb71f936beefb18",
+    "edited": false
+  },
+  {
+    "file": "scripts/richardson.py",
+    "source": "richardson.py",
+    "original_sha256": "071a8174841d1db0c142abf4533c2485396400465484e704cce2e57f972b6280",
+    "edited": false
+  },
+  {
+    "file": "scripts/weak_form.py",
+    "source": "weak_form.py",
+    "original_sha256": "68dfd604ed90cb05301081db8f2e44ab511b86e3f1b031cd9f473ac4d3011fa5",
+    "edited": false
+  },
+  {
+    "file": "scripts/conditioning.py",
+    "source": "conditioning.py",
+    "original_sha256": "7e54fb83e67920146829ca59615d544f2e03b39ce6973ea70f1f9d7e9840efce",
+    "edited": false
+  },
+  {
+    "file": "scripts/hertz_check.wl",
+    "source": "hertz_check.wl",
+    "original_sha256": "9c1569837f663e455cbc514c59116f4a1a452f859a1d170d995c3dbd244f9e98",
+    "edited": false
+  },
+  {
+    "file": "scripts/radial.py",
+    "source": "radial.py",
+    "original_sha256": "c2c8dd1646cc58e3c3e4cb13d78e935bd0424ad33916c2e5952da5495d2ff49d",
+    "edited": false
+  },
+  {
+    "file": "scripts/check.wl",
+    "source": "check.wl",
+    "original_sha256": "63fc41b000bc05daeb792386d0dccc6ba4bfbc8d66dd1b1fb935b7f3abaf07d9",
+    "edited": false
+  },
+  {
+    "file": "scripts/frozen_source.py",
+    "source": "frozen_source.py",
+    "original_sha256": "dab6d939dcb3695d8c58fa9b9c41367fe0ec79fa65c669c2e08cbef8dc8fddf6",
+    "edited": true
+  },
+  {
+    "file": "scripts/experiment.py",
+    "source": "experiment.py",
+    "original_sha256": "211dc46aff9758e954fe95a8ffdf8417f9b7323c2f8281128ec7f4da40705c8a",
+    "edited": true
+  },
+  {
+    "file": "scripts/verify.py",
+    "source": "verify.py",
+    "original_sha256": "2b1027600bd57f72878dccb8b32e08670dec6f79f7f4c2621a99d5cf1c7647f4",
+    "edited": true
+  },
+  {
+    "file": "scripts/extrapolate.py",
+    "source": "extrapolate.py",
+    "original_sha256": "9978c829b340a5f7ae646982cfa979bc9f3062cabcc2594bd89acbec3e81fe46",
+    "edited": true
+  },
+  {
+    "file": "scripts/draw.py",
+    "source": "draw.py",
+    "original_sha256": "ff6c0c293235511ae258d48eb4e8f52a68f9a105aadbc237c552eb53eb65d614",
+    "edited": true
+  },
+  {
+    "file": "scripts/signal_figure.py",
+    "source": "signal_figure.py",
+    "original_sha256": "692e6cd0da2bea8403fbf56d36d9753c44458c6d32dbcb377f950afab84204a2",
+    "edited": true
+  },
+  {
+    "file": "scripts/vacuum.py",
+    "source": "vacuum.py",
+    "original_sha256": "a5fe6dacab9e34f7b57dea860b2e5ac0cd680f0c13f47dba3ee36f1bfdf4ad76",
+    "edited": true
+  },
+  {
+    "file": "scripts/check_stationary.py",
+    "source": "check.py",
+    "original_sha256": "fc1e72936a1bd20fabfccd523c6b5ac62fc26337f47f73151dc3570b665f72a7",
+    "edited": true
+  },
+  {
+    "file": "scripts/quadrupole.py",
+    "source": "forward.py",
+    "original_sha256": "72a3c53ceecc3b5955c81f6078ecd000586edd2b3ef0aee71151adf8749ce519",
+    "edited": true
+  },
+  {
+    "file": "scripts/auxiliary/transfer.py",
+    "source": "transfer.py",
+    "original_sha256": "abf79d22d10d8ce50f662a5086ae1c4d105f9eaaf3d10ab1a4a0c3bb18f91c46",
+    "edited": true
+  },
+  {
+    "file": "scripts/auxiliary/receiver.py",
+    "source": "receiver.py",
+    "original_sha256": "e3e6d9d75d2b5742bce3c52ac99ac46d6a7a6837531e1a14ed8fa79f7e601319",
+    "edited": true
+  },
+  {
+    "file": "scripts/auxiliary/wave.py",
+    "source": "wave.py",
+    "original_sha256": "4c2d73db05aaf00b6a8abf9637a2d2a76b88c9f21f07a7918484ce68d187cf17",
+    "edited": false
+  },
+  {
+    "file": "scripts/auxiliary/paired.py",
+    "source": "paired.py",
+    "original_sha256": "a8c1e88c943f9393981e005b8d8de7bd08a5716e239a9ba07856094d6c1a0428",
+    "edited": true
+  },
+  {
+    "file": "scripts/auxiliary/spheres.py",
+    "source": "spheres.py",
+    "original_sha256": "8433252de313ec53ea24ceaaf95cb11e425684cdbe54f379a01ab209f35d14f9",
+    "edited": true
+  },
+  {
+    "file": "scripts/auxiliary/solver.py",
+    "source": "solver.py",
+    "original_sha256": "054b81bd798aeeed21814941a246c01721d5a86a9a253613076f223b6faafb2e",
+    "edited": false
+  },
+  {
+    "file": "scripts/auxiliary/burst.py",
+    "source": "burst.py",
+    "original_sha256": "f09df647644c8fcc25ec3a75abd1fd284516c6316ba7bf790751bc9118ea4a3a",
+    "edited": true
+  },
+  {
+    "file": "scripts/auxiliary/port.py",
+    "source": "port.py",
+    "original_sha256": "dbd45d583e1bfb3be5f6018de9ea2642153ae7e1d6dd74bcbbc67f6162aa6667",
+    "edited": true
+  },
+  {
+    "file": "stationary/ing/original/kerr_metric.py",
+    "source": "kerr_metric.py",
+    "original_sha256": "179f98bb1a2dc20bcba6b09fc8f1232f287809aeaa357dc0cd7cd9e7ffd07e11",
+    "edited": true
+  },
+  {
+    "file": "stationary/ing/original/shoom.py",
+    "source": "shoom.py",
+    "original_sha256": "091eabaa7fe0b9da2ac447fe3396a3b3bde67795498b59b7fa57ae7822025ef5",
+    "edited": true
+  }
+]

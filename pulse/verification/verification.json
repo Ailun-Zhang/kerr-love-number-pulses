@@ -1,0 +1,25 @@
+{
+  "max_relative_direct_angular": 1.4406410247005522e-110,
+  "max_absolute_direct_D": 1.8017522151143343e-39,
+  "max_W_relative": 4.59834729697662e-15,
+  "max_J_absolute": 4.149180220086841e-12,
+  "independent_outgoing_code_sha256": "c2c8dd1646cc58e3c3e4cb13d78e935bd0424ad33916c2e5952da5495d2ff49d",
+  "cost": {
+    "L": 512,
+    "ref_half_over_one": [
+      0.12839607709615666,
+      0.12811796558737565
+    ],
+    "ref_two_over_one": [
+      7.146262206747629,
+      7.177324128127249
+    ],
+    "idealized_target_sd_ratio_half_one": 10.401104268017754,
+    "idealized_target_sd_ratio_one_two": 1.3341454665259997
+  },
+  "scipy": "1.17.1",
+  "flint": "0.9.0",
+  "mpmath": "1.4.1",
+  "production_integrity": true,
+  "posthoc_max_complex_dc_difference_at_csv_precision": 5.329070518200751e-15
+}

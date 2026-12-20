@@ -1,0 +1,200 @@
+{
+ "spin": 0.5593292071858694,
+ "tag": "quick",
+ "offset": 0,
+ "control_hash": "ed427a2bef9b2a8ad248d440ebada344a015ed565dac0549b3e10ff7363232b3",
+ "inputs": {
+  "HPZ_force.json": "49917cd18b6c8747a863d3e0793eecbb4ee2ff1ca3624507d59e8151f7b407e8",
+  "HPZ_actuator.json": "ac91ff568e243f665ef2b36a925f009e5f8d1cc1547a45644065fff5857f4eaf",
+  "PPN_force.json": "3226218501a8262e81ec2ddf70ac704bb1c14971d55fdddea196748c1a70b0a5",
+  "PPN_actuator.json": "56021ccd8b054636de6c5c378756b96baa95282fa445d9541f47d627b889b1a8"
+ },
+ "grid": [
+  390,
+  325,
+  390,
+  410
+ ],
+ "radial": {
+  "modes": 5,
+  "angular": 14,
+  "horizon": 84,
+  "far": 46.0,
+  "tilt": 0.35,
+  "asym": 41,
+  "step": 0.084,
+  "degree": 37
+ },
+ "checks": [
+  {
+   "resolution": "quick",
+   "offset": 0,
+   "L": 128,
+   "receiver_min_v": -0.9999828403121965,
+   "receiver_max_v": 0.9999828403121965,
+   "max_abs_record": 185824.02287542078,
+   "angular_branch_consistency": 2.933924751494574e-16,
+   "equator_consistency": 4.1539748649520584e-16,
+   "max_omitted_spherical": 3.632122115910766e-05,
+   "eigenvector_zero_overlap": 0.962323713762198
+  },
+  {
+   "resolution": "quick",
+   "offset": 0,
+   "L": 192,
+   "receiver_min_v": -0.9999828403121965,
+   "receiver_max_v": 0.9999828403121965,
+   "max_abs_record": 88979.73165170707,
+   "angular_branch_consistency": 5.664695024942063e-16,
+   "equator_consistency": 9.021397250724888e-16,
+   "max_omitted_spherical": 2.4933625687684294e-06,
+   "eigenvector_zero_overlap": 0.9839628286284896
+  },
+  {
+   "resolution": "quick",
+   "offset": 0,
+   "L": 256,
+   "receiver_min_v": -0.9999828403121965,
+   "receiver_max_v": 0.9999828403121965,
+   "max_abs_record": 53178.508252063235,
+   "angular_branch_consistency": 4.164806061369916e-16,
+   "equator_consistency": 8.951976717508634e-16,
+   "max_omitted_spherical": 2.6415169632798815e-07,
+   "eigenvector_zero_overlap": 0.9912759720718074
+  },
+  {
+   "resolution": "quick",
+   "offset": 0,
+   "L": 384,
+   "receiver_min_v": -0.9999828403121965,
+   "receiver_max_v": 0.9999828403121965,
+   "max_abs_record": 30149.059699104128,
+   "angular_branch_consistency": 3.072118755310345e-16,
+   "equator_consistency": 6.411622735151204e-16,
+   "max_omitted_spherical": 9.199510592269239e-09,
+   "eigenvector_zero_overlap": 0.9962782089788769
+  },
+  {
+   "resolution": "quick",
+   "offset": 0,
+   "L": 512,
+   "receiver_min_v": -0.9999828403121965,
+   "receiver_max_v": 0.9999828403121965,
+   "max_abs_record": 21171.441212416197,
+   "angular_branch_consistency": 3.07140909267951e-16,
+   "equator_consistency": 6.390390400128237e-16,
+   "max_omitted_spherical": 6.935984676549032e-10,
+   "eigenvector_zero_overlap": 0.9979543030476193
+  },
+  {
+   "resolution": "quick",
+   "offset": 0,
+   "L": 768,
+   "receiver_min_v": -0.9999828403121965,
+   "receiver_max_v": 0.9999828403121965,
+   "max_abs_record": 13225.408875607623,
+   "angular_branch_consistency": 3.158708750405148e-16,
+   "equator_consistency": 7.937908381840635e-16,
+   "max_omitted_spherical": 2.3455073910073246e-11,
+   "eigenvector_zero_overlap": 0.9991130189547777
+  },
+  {
+   "resolution": "quick",
+   "offset": 0,
+   "L": 1024,
+   "receiver_min_v": -0.9999828403121965,
+   "receiver_max_v": 0.9999828403121965,
+   "max_abs_record": 9635.304593191417,
+   "angular_branch_consistency": 2.8470459487587834e-16,
+   "equator_consistency": 6.761416986017411e-16,
+   "max_omitted_spherical": 2.426107477062684e-12,
+   "eigenvector_zero_overlap": 0.9995074946590338
+  },
+  {
+   "resolution": "quick",
+   "offset": 0,
+   "L": 1536,
+   "receiver_min_v": -0.9999828403121965,
+   "receiver_max_v": 0.9999828403121965,
+   "max_abs_record": 6236.600121088538,
+   "angular_branch_consistency": 4.0701906411651964e-16,
+   "equator_consistency": 5.979994290593299e-16,
+   "max_omitted_spherical": 1.1554226433329916e-13,
+   "eigenvector_zero_overlap": 0.9997840065092148
+  },
+  {
+   "resolution": "quick",
+   "offset": 0,
+   "L": 2048,
+   "receiver_min_v": -0.9999828403121965,
+   "receiver_max_v": 0.9999828403121965,
+   "max_abs_record": 4617.226225236432,
+   "angular_branch_consistency": 4.274593946895671e-16,
+   "equator_consistency": 1.0454781975387695e-15,
+   "max_omitted_spherical": 1.426642370834114e-14,
+   "eigenvector_zero_overlap": 0.9998793269255069
+  },
+  {
+   "resolution": "quick",
+   "offset": 0,
+   "L": 3072,
+   "receiver_min_v": -0.9999828403121965,
+   "receiver_max_v": 0.9999828403121965,
+   "max_abs_record": 3045.8763150783625,
+   "angular_branch_consistency": 3.872500490614019e-16,
+   "equator_consistency": 6.358356785392659e-16,
+   "max_omitted_spherical": 7.73958039540876e-16,
+   "eigenvector_zero_overlap": 0.99994673563994
+  },
+  {
+   "resolution": "quick",
+   "offset": 0,
+   "L": 4096,
+   "receiver_min_v": -0.9999828403121965,
+   "receiver_max_v": 0.9999828403121965,
+   "max_abs_record": 2275.531268221975,
+   "angular_branch_consistency": 2.2704796532569176e-16,
+   "equator_consistency": 6.143086460660844e-16,
+   "max_omitted_spherical": 9.942043281933164e-17,
+   "eigenvector_zero_overlap": 0.9999701427697009
+  },
+  {
+   "resolution": "quick",
+   "offset": 0,
+   "L": 8192,
+   "receiver_min_v": -0.9999828403121965,
+   "receiver_max_v": 0.9999828403121965,
+   "max_abs_record": 1141.8186622817102,
+   "angular_branch_consistency": 3.0374571971934344e-16,
+   "equator_consistency": 8.271424204228771e-16,
+   "max_omitted_spherical": 7.312973953420874e-19,
+   "eigenvector_zero_overlap": 0.9999925748110089
+  },
+  {
+   "resolution": "quick",
+   "offset": 0,
+   "L": 16384,
+   "receiver_min_v": -0.9999828403121965,
+   "receiver_max_v": 0.9999828403121965,
+   "max_abs_record": 592.3787405489999,
+   "angular_branch_consistency": 3.4639675756329284e-16,
+   "equator_consistency": 8.315248999200112e-16,
+   "max_omitted_spherical": 5.564695830463192e-21,
+   "eigenvector_zero_overlap": 0.9999981486064218
+  }
+ ],
+ "stationary": [
+  [
+   -8.881784197001252e-16,
+   21.02828561876036
+  ],
+  [
+   14.01153699584323,
+   -7.284388447097142
+  ],
+  [
+   1.0,
+   -4.676841494605895e-37
+  ]
+ ]
+}

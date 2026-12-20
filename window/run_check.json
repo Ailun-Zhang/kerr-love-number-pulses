@@ -1,0 +1,25 @@
+{
+  "target": "59 projected Kerr waveform records, 6 extra angular stress controls",
+  "launcher": "python run.py full",
+  "runtime_seconds": 195.3,
+  "compared_tables": {
+    "angular_stress.csv": true,
+    "control_0_+0.json": true,
+    "control_1_+0.json": true,
+    "control_1_+1.json": true,
+    "control_1_-1.json": true,
+    "headline.csv": true,
+    "mirror.json": true,
+    "propagation_fine_+0.json": true,
+    "propagation_fine_+1.json": true,
+    "propagation_fine_-1.json": true,
+    "propagation_main_+0.json": true,
+    "propagation_main_+1.json": true,
+    "propagation_main_-1.json": true,
+    "propagation_quick_+0.json": true,
+    "readings.csv": true,
+    "refinements.csv": true,
+    "window_checks.json": true
+  },
+  "analytic_noise_mc_ratio": 0.9974936072681609
+}

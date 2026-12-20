@@ -1,0 +1,104 @@
+{
+ "spin": 0.5493292071858694,
+ "tag": "fine",
+ "offset": -1,
+ "control_hash": "08a65aeec7b268379e2e8140da735dede5edc3705eba2715468d4ed77de9ad29",
+ "inputs": {
+  "HPZ_force.json": "49917cd18b6c8747a863d3e0793eecbb4ee2ff1ca3624507d59e8151f7b407e8",
+  "HPZ_actuator.json": "ac91ff568e243f665ef2b36a925f009e5f8d1cc1547a45644065fff5857f4eaf",
+  "PPN_force.json": "3226218501a8262e81ec2ddf70ac704bb1c14971d55fdddea196748c1a70b0a5",
+  "PPN_actuator.json": "56021ccd8b054636de6c5c378756b96baa95282fa445d9541f47d627b889b1a8"
+ },
+ "grid": [
+  720,
+  535,
+  700,
+  700
+ ],
+ "radial": {
+  "modes": 9,
+  "angular": 24,
+  "horizon": 174,
+  "far": 71.0,
+  "tilt": 0.44,
+  "asym": 65,
+  "step": 0.053,
+  "degree": 47
+ },
+ "checks": [
+  {
+   "resolution": "fine",
+   "offset": -1,
+   "L": 256,
+   "receiver_min_v": -0.9999941072178984,
+   "receiver_max_v": 0.9999941072178984,
+   "max_abs_record": 51382.9341446018,
+   "angular_branch_consistency": 3.0074952317682283e-16,
+   "equator_consistency": 6.644818147535339e-16,
+   "max_omitted_spherical": 2.3175160435954652e-07,
+   "eigenvector_zero_overlap": 0.9710711194486421
+  },
+  {
+   "resolution": "fine",
+   "offset": -1,
+   "L": 512,
+   "receiver_min_v": -0.9999941072178984,
+   "receiver_max_v": 0.9999941072178984,
+   "max_abs_record": 20454.165802905827,
+   "angular_branch_consistency": 4.722488411775875e-16,
+   "equator_consistency": 8.797206688992494e-16,
+   "max_omitted_spherical": 6.075284978207919e-10,
+   "eigenvector_zero_overlap": 0.9933151166145137
+  },
+  {
+   "resolution": "fine",
+   "offset": -1,
+   "L": 1024,
+   "receiver_min_v": -0.9999941072178984,
+   "receiver_max_v": 0.9999941072178984,
+   "max_abs_record": 9306.146211491072,
+   "angular_branch_consistency": 4.2237347313481556e-16,
+   "equator_consistency": 8.196026611164805e-16,
+   "max_omitted_spherical": 2.09967277011312e-12,
+   "eigenvector_zero_overlap": 0.9984244187536835
+  },
+  {
+   "resolution": "fine",
+   "offset": -1,
+   "L": 2048,
+   "receiver_min_v": -0.9999941072178984,
+   "receiver_max_v": 0.9999941072178984,
+   "max_abs_record": 4460.210041891434,
+   "angular_branch_consistency": 5.012355066834193e-16,
+   "equator_consistency": 9.581230447266377e-16,
+   "max_omitted_spherical": 1.243858336055686e-14,
+   "eigenvector_zero_overlap": 0.9996191859709288
+  },
+  {
+   "resolution": "fine",
+   "offset": -1,
+   "L": 4096,
+   "receiver_min_v": -0.9999941072178984,
+   "receiver_max_v": 0.9999941072178984,
+   "max_abs_record": 2192.4810453244577,
+   "angular_branch_consistency": 4.2935428599698064e-16,
+   "equator_consistency": 8.371028591687028e-16,
+   "max_omitted_spherical": 8.581725069264483e-17,
+   "eigenvector_zero_overlap": 0.9999064823613181
+  }
+ ],
+ "stationary": [
+  [
+   0.1057536850831271,
+   21.371889323933516
+  ],
+  [
+   12.861306351016676,
+   -7.633791874076367
+  ],
+  [
+   1.0,
+   9.378430400876141e-55
+  ]
+ ]
+}
