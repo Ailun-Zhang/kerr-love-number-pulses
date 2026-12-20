@@ -1,6 +1,6 @@
 # A Radiative Null Test for Cubic Love Numbers of Kerr Black Holes
 
-[Alan Zhang](https://orcid.org/0009-0000-1187-0755) · [Citation](CITATION.cff) · [Figures](figures/)
+[Alan Zhang](https://orcid.org/0009-0000-1187-0755) · [Preprint](https://doi.org/10.5281/zenodo.25456386) · [Citation](CITATION.cff) · [Figures](figures/)
 
 Can a gravitational-wave pulse reveal a stationary tidal response? This repository reproduces a controlled Kerr experiment. Two orientations of the applied tides select different real parts of a cubic mass octupole. At the critical spin $\chi_*=\sqrt{56/179}$, the aligned orientation loses the leading mixed $m=\pm3$ plus strain, while the rotated orientation retains a signal. The full complex moment is nonzero.
 
@@ -74,3 +74,14 @@ The numerical errors depend on the specified drive, clock, projection and receiv
 ## Attribution and file integrity
 
 The [provenance notes](pulse/ORIGINS.md) identify the inherited Kerr routines and the scope of their [MIT license](pulse/stationary/ing/original/LICENSE). The [SHA-256 manifest](CONTENTS.sha256) records the distributed files. On systems with GNU coreutils, run `sha256sum --check CONTENTS.sha256` from the repository root before changing any files.
+
+## Related papers
+
+| Study | Preprint | Code |
+|---|---|---|
+| Cubic Love Numbers of Kerr-Newman Black Holes | [Zenodo](https://doi.org/10.5281/zenodo.25248655) | [GitHub](https://github.com/Ailun-Zhang/kerr-newman-love-numbers) |
+| Probing Cubic Love Numbers through Black Hole Absorption | [Zenodo](https://doi.org/10.5281/zenodo.25456419) | [GitHub](https://github.com/Ailun-Zhang/kerr-love-number-inspirals) |
+
+## License
+
+The author’s code and its documentation are available under the [MIT license](LICENSE). The article, original scientific figures and data are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Existing notices and terms for third-party material still apply. See [the origins of the computational routines](pulse/ORIGINS.md).

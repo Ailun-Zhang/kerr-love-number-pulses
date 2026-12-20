@@ -7,6 +7,8 @@ authors:
   - family-names: Zhang
     given-names: Alan
     orcid: "https://orcid.org/0009-0000-1187-0755"
+license: MIT
+date-released: "2026-12-20"
 repository-code: "https://github.com/Ailun-Zhang/kerr-love-number-pulses"
 keywords:
   - tidal Love numbers
@@ -20,3 +22,5 @@ preferred-citation:
       given-names: Alan
       orcid: "https://orcid.org/0009-0000-1187-0755"
   year: 2026
+  doi: "10.5281/zenodo.25456386"
+  url: "https://doi.org/10.5281/zenodo.25456386"
