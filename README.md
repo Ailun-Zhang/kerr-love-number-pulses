@@ -65,7 +65,7 @@ The [Wolfram Language checks](wolfram/) are optional. The two Python workflows d
 
 ## Reference values and limits
 
-* At $\chi_*$ the stationary readings are $C=0$ and $D\simeq14.01$. The independent quadrupole ratio has magnitude $about 6.2151$.
+* At $\chi_*$ the stationary readings are $C=0$ and $D\simeq14.01$. The independent quadrupole ratio has magnitude $|Q_{22}|_*\simeq6.2151$.
 * At $\chi_*-0.01$ the broad-shell aligned reading changes from $-0.0100$ at $L/M=4096$ to $+0.1057$ at $L/M=262144$.
 * At $\chi_*$ the six-column absolute complex error drops from $9.18\times10^{-9}$ at $L/M=4096$ to $1.41\times10^{-10}$ at $8192$.
 
